@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+let N = Number(prompt("Digite até qual número você quer ver a tabuada:"));
+
+for (let i = 1; i <= N; i++) {
+  document.write("<h3>Tabuada do " + i + "</h3>");   // título da tabuada
+  for (let j = 1; j <= 10; j++) {
+    document.write(i + " x " + j + " = " + (i * j) + "<br>"); // escreve cada conta
+  }
+  document.write("<hr>"); // linha separando cada tabuada
+}
+
+document.write("Essas são todas as tabuadas até o número " + N + ".");
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let aprovados = 0;   // Conta quantos alunos passaram
+
+let resposta = "S";  // Começa com "S" para rodar pelo menos uma vez
+
+while (resposta === "S") {
+  let nota1 = Number(prompt("Digite a primeira nota:"));
+  let nota2 = Number(prompt("Digite a segunda nota:"));
+
+  let media = (nota1 + nota2) / 2;
+
+  if (media >= 9.5) {
+    alert("Aluno aprovado! Média: " + media);
+    aprovados = aprovados + 1;
+  } else {
+    alert("Aluno reprovado! Média: " + media);
+  }
+
+  resposta = prompt("Calcular a média de outro aluno? (S/N)");
+}
+
+alert("Quantidade de alunos aprovados: " + aprovados);
+</script>
+</body>
+</html>

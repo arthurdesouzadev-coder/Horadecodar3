@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   <script>
+function inicio() {
+  let escolha = prompt("Escolha um fio: vermelho, azul ou amarelo. Qual você corta primeiro?");
+
+  if (escolha === "amarelo") {
+    let i = 30;
+    let timer = setInterval(function() {
+      alert("Você tem " + i + " segundos para desarmar a bomba!");
+      i--;
+      if (i < 0) {
+        clearInterval(timer);
+        alert("EXPLOSÃO 💥");
+      }
+    }, 500); // 1000 ms = 1 segundo
+  } else if (escolha === "azul") {
+    alert("Você cortou o fio azul, a bomba explodiu na hora. Você perdeu!");
+  } else if (escolha === "vermelho") {
+    alert("Parabéns! Você cortou o fio vermelho e desarmou a bomba. Você ganhou!");
+  } else {
+    alert("Opção inválida. Escolha entre vermelho, azul ou amarelo.");
+  }
+}
+
+inicio();
+</script>
+</head>
+<body>
+
+
+
+</body>
+</html>

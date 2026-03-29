@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script>
+function inicio() {
+  // Pede o primeiro número
+  let n1 = Number(prompt("Digite o primeiro número:"));
+
+  // Pede o segundo número
+  let n2 = Number(prompt("Digite o segundo número (não pode ser zero ou negativo):"));
+
+  // Enquanto o segundo número for menor ou igual a zero, pede de novo
+  while (n2 <= 0) {
+    n2 = Number(prompt("Valor inválido! Digite novamente (maior que zero):"));
+  }
+
+  // Faz a divisão
+  let resultado = n1 / n2;
+
+  // Mostra o resultado
+  alert("O resultado da divisão é: " + resultado);
+}
+
+inicio();
+
+        </Script>                              
+</head>
+<body>
+    
+</body>
+</html>
